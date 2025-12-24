@@ -1,0 +1,318 @@
+2025-12-18 15:12:43,511 - INFO - Lead scoring initiated - Name: Mughees Ahmed, Company: AMCE, Job: Director, Source: website form, Message length: 104
+2025-12-18 15:12:43,511 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-18 15:12:43,517 - INFO - ML Model lead_classifier_logistic.pkl: Prediction Hot, Confidence 48.99%
+2025-12-18 15:12:43,519 - INFO - ML Model lead_classifier_naive_bayes.pkl: Prediction Hot, Confidence 78.96%
+2025-12-18 15:12:43,520 - INFO - ML Model lead_classifier_svm.pkl: Prediction Hot, Confidence 43.23%
+2025-12-18 15:14:24,236 - INFO - Lead scoring initiated - Name: Mughees Ahmed, Company: AMCE, Job: Director, Source: website form, Message length: 104
+2025-12-18 15:14:24,238 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-18 15:14:24,244 - INFO - ML Model lead_classifier_logistic.pkl: Prediction Hot, Confidence 48.99%
+2025-12-18 15:14:24,246 - INFO - ML Model lead_classifier_naive_bayes.pkl: Prediction Hot, Confidence 78.96%
+2025-12-18 15:14:24,252 - INFO - ML Model lead_classifier_svm.pkl: Prediction Hot, Confidence 43.23%
+2025-12-18 15:21:52,451 - INFO - Lead scoring initiated - Name: Mughees Ahmed, Company: AMCE, Job: Director, Source: website form, Message length: 104
+2025-12-18 15:21:52,451 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-18 15:21:52,455 - INFO - ML Model lead_classifier_logistic.pkl: Prediction Hot, Confidence 48.99%
+2025-12-18 15:21:52,456 - INFO - ML Model lead_classifier_naive_bayes.pkl: Prediction Hot, Confidence 78.96%
+2025-12-18 15:21:52,457 - INFO - ML Model lead_classifier_svm.pkl: Prediction Hot, Confidence 43.23%
+2025-12-18 15:21:52,494 - INFO - Lead saved to training data - Label: Hot
+2025-12-18 15:24:18,049 - INFO - Lead scoring initiated - Name: Mughees Ahmed, Company: AMCE, Job: Director, Source: website form, Message length: 104
+2025-12-18 15:24:18,049 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-18 15:24:18,053 - INFO - ML Model lead_classifier_logistic.pkl: Prediction Hot, Confidence 48.99%
+2025-12-18 15:24:18,054 - INFO - ML Model lead_classifier_naive_bayes.pkl: Prediction Hot, Confidence 78.96%
+2025-12-18 15:24:18,055 - INFO - ML Model lead_classifier_svm.pkl: Prediction Hot, Confidence 43.23%
+2025-12-18 15:28:00,937 - INFO - Lead scoring initiated - Name: Mughees Ahmed, Company: AMCE, Job: Director, Source: website form, Message length: 104
+2025-12-18 15:28:00,938 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-18 15:28:00,986 - INFO - ML Model lead_classifier_logistic.pkl: Prediction Hot, Confidence 56.90%
+2025-12-18 15:28:00,989 - INFO - ML Model lead_classifier_naive_bayes.pkl: Prediction Hot, Confidence 96.14%
+2025-12-18 15:28:00,991 - INFO - ML Model lead_classifier_svm.pkl: Prediction Hot, Confidence 66.87%
+2025-12-18 15:35:23,883 - INFO - Lead scoring initiated - Name: Mughees Ahmed, Company: AMCE, Job: Director, Source: website form, Message length: 104
+2025-12-18 15:35:23,883 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-18 15:35:23,923 - INFO - ML Model lead_classifier_logistic.pkl: Prediction Warm, Confidence 70.92%
+2025-12-18 15:35:23,925 - INFO - ML Model lead_classifier_naive_bayes.pkl: Prediction Warm, Confidence 82.39%
+2025-12-18 15:35:23,928 - INFO - ML Model lead_classifier_svm.pkl: Prediction Warm, Confidence 70.80%
+2025-12-18 15:37:36,464 - INFO - Lead scoring initiated - Name: Mughees Ahmed, Company: AMCE, Job: Director, Source: website form, Message length: 104
+2025-12-18 15:37:36,464 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-18 15:37:36,468 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 70.92%
+2025-12-18 15:37:36,470 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 82.39%
+2025-12-18 15:37:36,473 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 70.80%
+2025-12-18 15:41:36,432 - INFO - Lead scoring initiated - Name: , Company: , Job: , Source: None, Message length: 0
+2025-12-18 15:46:08,281 - INFO - Lead scoring initiated - Name: , Company: , Job: , Source: None, Message length: 0
+2025-12-18 15:46:08,282 - INFO - Rule-based scoring - Score: 175, Label: Hot, Confidence: 99.48%
+2025-12-18 15:46:08,286 - INFO - ML Model Logistic Regression: Prediction Hot, Confidence 67.37%
+2025-12-18 15:46:08,288 - INFO - ML Model Naive Bayes: Prediction Hot, Confidence 97.90%
+2025-12-18 15:46:08,290 - INFO - ML Model Support Vector Machine: Prediction Hot, Confidence 60.34%
+2025-12-19 14:35:19,326 - INFO - Lead scoring initiated - Name: Saddam Hussain, Company: GOV , Job: President, Source: email, Message length: 219
+2025-12-19 14:35:19,329 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-19 14:35:22,750 - INFO - ML Model lead_classifier_ensemble.pkl: Prediction Warm, Confidence 83.22%
+2025-12-19 14:35:22,754 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 50.23%
+2025-12-19 14:35:22,758 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 98.34%
+2025-12-19 14:35:22,762 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 68.19%
+2025-12-19 14:35:24,389 - INFO - Lead scoring initiated - Name: Saddam Hussain, Company: GOV , Job: President, Source: email, Message length: 219
+2025-12-19 14:35:24,389 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-19 14:35:24,396 - INFO - ML Model lead_classifier_ensemble.pkl: Prediction Warm, Confidence 83.22%
+2025-12-19 14:35:24,398 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 50.23%
+2025-12-19 14:35:24,400 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 98.34%
+2025-12-19 14:35:24,403 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 68.19%
+2025-12-22 11:34:36,093 - INFO - Lead scoring initiated - Name: Hans Strydr, Company: ACME, Job: President, Source: email, Message length: 237
+2025-12-22 11:34:36,094 - INFO - Rule-based scoring - Score: 40, Label: Warm, Confidence: 76.85%
+2025-12-22 11:34:39,618 - ERROR - Failed to load/predict with model Ensemble: unsupported format string passed to NoneType.__format__
+2025-12-22 11:34:39,621 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 39.97%
+2025-12-22 11:34:39,626 - INFO - ML Model Naive Bayes: Prediction Hot, Confidence 58.38%
+2025-12-22 11:34:39,628 - INFO - ML Model Support Vector Machine: Prediction Hot, Confidence 52.90%
+2025-12-22 11:37:14,102 - INFO - Lead scoring initiated - Name: Hans Strydr, Company: ACME, Job: President, Source: email, Message length: 237
+2025-12-22 11:37:14,102 - INFO - Rule-based scoring - Score: 40, Label: Warm, Confidence: 76.85%
+2025-12-22 11:37:14,114 - ERROR - Failed to load/predict with model Ensemble: unsupported format string passed to NoneType.__format__
+2025-12-22 11:37:14,119 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 39.97%
+2025-12-22 11:37:14,120 - INFO - ML Model Naive Bayes: Prediction Hot, Confidence 58.38%
+2025-12-22 11:37:14,121 - INFO - ML Model Support Vector Machine: Prediction Hot, Confidence 52.90%
+2025-12-22 11:54:57,931 - INFO - Lead scoring initiated - Name: Hans Strydr, Company: ACME, Job: President, Source: None, Message length: 237
+2025-12-22 11:54:57,932 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-22 11:54:57,987 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 11:54:57,989 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 39.97%
+2025-12-22 11:54:57,991 - INFO - ML Model Naive Bayes: Prediction Hot, Confidence 58.38%
+2025-12-22 11:54:57,993 - INFO - ML Model Support Vector Machine: Prediction Hot, Confidence 52.90%
+2025-12-22 11:57:17,800 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 11:58:15,415 - INFO - Lead scoring initiated - Name: Hans Stryr, Company: ACME, Job: Prseident, Source: email, Message length: 237
+2025-12-22 11:58:15,416 - INFO - Rule-based scoring - Score: 40, Label: Warm, Confidence: 76.85%
+2025-12-22 11:58:15,423 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 11:58:15,425 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.97%
+2025-12-22 11:58:15,428 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 58.38%
+2025-12-22 11:58:15,433 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 52.90%
+2025-12-22 12:03:40,586 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 12:03:40,597 - INFO - Lead scoring initiated - Name: Hans Stryr, Company: ACME, Job: Prseident, Source: email, Message length: 237
+2025-12-22 12:03:40,598 - INFO - Rule-based scoring - Score: 40, Label: Warm, Confidence: 76.85%
+2025-12-22 12:03:40,604 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 12:03:40,607 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.97%
+2025-12-22 12:03:40,609 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 58.38%
+2025-12-22 12:03:40,611 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 52.90%
+2025-12-22 12:05:23,708 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 12:05:23,721 - INFO - Lead scoring initiated - Name: Hans Stryr, Company: ACME, Job: Prseident, Source: email, Message length: 237
+2025-12-22 12:05:23,721 - INFO - Rule-based scoring - Score: 40, Label: Warm, Confidence: 76.85%
+2025-12-22 12:05:23,728 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 12:05:23,730 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.97%
+2025-12-22 12:05:23,732 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 58.38%
+2025-12-22 12:05:23,734 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 52.90%
+2025-12-22 12:05:58,300 - INFO - Lead scoring initiated - Name: Hans Strydr, Company: Acme, Job: President, Source: email, Message length: 237
+2025-12-22 12:05:58,300 - INFO - Rule-based scoring - Score: 40, Label: Warm, Confidence: 76.85%
+2025-12-22 12:05:58,305 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 12:05:58,306 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.97%
+2025-12-22 12:05:58,308 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 58.38%
+2025-12-22 12:05:58,309 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 52.90%
+2025-12-22 12:09:53,953 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 12:09:53,965 - INFO - Lead scoring initiated - Name: Hans Strydr, Company: Acme, Job: President, Source: email, Message length: 237
+2025-12-22 12:09:53,966 - INFO - Rule-based scoring - Score: 40, Label: Warm, Confidence: 76.85%
+2025-12-22 12:09:53,971 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 12:09:53,973 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.97%
+2025-12-22 12:09:53,974 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 58.38%
+2025-12-22 12:09:53,975 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 52.90%
+2025-12-22 12:10:28,104 - INFO - Lead scoring initiated - Name: Hans Strydr, Company: ACME, Job: President, Source: LinkedIn, Message length: 237
+2025-12-22 12:10:28,105 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-22 12:10:28,115 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 12:10:28,117 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.97%
+2025-12-22 12:10:28,119 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 58.38%
+2025-12-22 12:10:28,120 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 52.90%
+2025-12-22 12:12:09,274 - INFO - Lead scoring initiated - Name: Hans Strydr, Company: ACME, Job: President, Source: LinkedIn, Message length: 237
+2025-12-22 12:12:09,274 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-22 12:12:09,280 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 12:12:09,281 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.97%
+2025-12-22 12:12:09,283 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 58.38%
+2025-12-22 12:12:09,284 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 52.90%
+2025-12-22 12:13:28,454 - INFO - Lead scoring initiated - Name: Hans Strydr, Company: ACME, Job: President, Source: LinkedIn, Message length: 237
+2025-12-22 12:13:28,454 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-22 12:13:28,459 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 12:13:28,461 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.97%
+2025-12-22 12:13:28,463 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 58.38%
+2025-12-22 12:13:28,465 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 52.90%
+2025-12-22 12:13:44,726 - INFO - Lead scoring initiated - Name: Hans Strydr, Company: ACME, Job: President, Source: LinkedIn, Message length: 237
+2025-12-22 12:13:44,726 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-22 12:13:44,732 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 12:13:44,733 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.97%
+2025-12-22 12:13:44,734 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 58.38%
+2025-12-22 12:13:44,736 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 52.90%
+2025-12-22 12:15:24,741 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 12:15:49,466 - INFO - Lead scoring initiated - Name: Hans Strydr, Company: ACME, Job: President, Source: None, Message length: 237
+2025-12-22 12:15:49,466 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-22 12:15:49,471 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 12:15:49,473 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.97%
+2025-12-22 12:15:49,475 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 58.38%
+2025-12-22 12:15:49,477 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 52.90%
+2025-12-22 12:16:48,611 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 12:16:52,357 - INFO - Lead scoring initiated - Name: Hans Strydr, Company: ACME, Job: President, Source: None, Message length: 237
+2025-12-22 12:16:52,357 - INFO - Rule-based scoring - Score: 30, Label: Warm, Confidence: 71.09%
+2025-12-22 12:16:52,363 - INFO - ML Model Ensemble: Prediction Warm, Confidence 55.21%
+2025-12-22 12:16:52,364 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.97%
+2025-12-22 12:16:52,365 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 58.38%
+2025-12-22 12:16:52,367 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 52.90%
+2025-12-22 12:16:58,468 - INFO - Lead saved to training data - Label: Warm
+2025-12-22 12:23:09,956 - INFO - Lead scoring initiated - Name: Hans Battenburg, Company: Fanta, Job: VP, Source: None, Message length: 269
+2025-12-22 12:23:09,957 - INFO - Rule-based scoring - Score: 105, Label: Hot, Confidence: 95.89%
+2025-12-22 12:23:09,962 - INFO - ML Model Ensemble: Prediction Cold, Confidence 43.82%
+2025-12-22 12:23:09,964 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 39.42%
+2025-12-22 12:23:09,966 - INFO - ML Model Naive Bayes: Prediction Hot, Confidence 81.25%
+2025-12-22 12:23:09,969 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 55.12%
+2025-12-22 12:24:58,531 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 12:25:02,767 - INFO - Lead scoring initiated - Name: Hans Battenburg, Company: Fanta, Job: VP, Source: None, Message length: 269
+2025-12-22 12:25:02,768 - INFO - Rule-based scoring - Score: 105, Label: Hot, Confidence: 95.89%
+2025-12-22 12:25:02,774 - INFO - ML Model Ensemble: Prediction Hot, Confidence 43.82%
+2025-12-22 12:25:02,776 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 39.42%
+2025-12-22 12:25:02,778 - INFO - ML Model Naive Bayes: Prediction Hot, Confidence 81.25%
+2025-12-22 12:25:02,780 - INFO - ML Model Support Vector Machine: Prediction Hot, Confidence 55.12%
+2025-12-22 12:25:32,434 - INFO - Lead saved to training data - Label: Hot
+2025-12-22 12:27:42,155 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 12:27:43,616 - INFO - Lead scoring initiated - Name: Hans Battenburg, Company: Fanta, Job: VP, Source: None, Message length: 269
+2025-12-22 12:27:43,616 - INFO - Rule-based scoring - Score: 105, Label: Hot, Confidence: 95.89%
+2025-12-22 12:27:43,622 - INFO - ML Model Ensemble: Prediction Hot, Confidence 43.82%
+2025-12-22 12:27:43,623 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 39.42%
+2025-12-22 12:27:43,625 - INFO - ML Model Naive Bayes: Prediction Hot, Confidence 81.25%
+2025-12-22 12:27:43,626 - INFO - ML Model Support Vector Machine: Prediction Hot, Confidence 55.12%
+2025-12-22 12:29:03,968 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 12:30:08,168 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 12:39:30,094 - INFO - Lead saved to training data - Label: Hot
+2025-12-22 15:42:18,325 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 15:42:34,273 - INFO - Lead scoring initiated - Name: Hans Battenburg, Company: Fanta, Job: VP, Source: None, Message length: 269
+2025-12-22 15:42:34,276 - INFO - Rule-based scoring - Score: 105, Label: Hot, Confidence: 95.89%
+2025-12-22 15:42:34,310 - INFO - ML Model Ensemble: Prediction Hot, Confidence 43.82%
+2025-12-22 15:42:34,312 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 39.42%
+2025-12-22 15:42:34,314 - INFO - ML Model Naive Bayes: Prediction Hot, Confidence 81.25%
+2025-12-22 15:42:34,315 - INFO - ML Model Support Vector Machine: Prediction Hot, Confidence 55.12%
+2025-12-22 16:05:07,571 - INFO - Lead scoring initiated - Name: Mughees Ahmef, Company: Fanta, Job: Intern, Source: contact form, Message length: 0
+2025-12-22 16:05:07,571 - WARNING - Scoring attempted without message
+2025-12-22 16:05:12,012 - INFO - Lead scoring initiated - Name: Mughees Ahmef, Company: Fanta, Job: Intern, Source: contact form, Message length: 2
+2025-12-22 16:05:12,012 - INFO - Rule-based scoring - Score: 0, Label: Warm, Confidence: 50.00%
+2025-12-22 16:05:15,734 - INFO - ML Model Ensemble: Prediction Warm, Confidence 45.58%
+2025-12-22 16:05:15,736 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 34.95%
+2025-12-22 16:05:15,739 - INFO - ML Model Naive Bayes: Prediction Hot, Confidence 38.87%
+2025-12-22 16:05:15,740 - INFO - ML Model Support Vector Machine: Prediction Cold, Confidence 43.82%
+2025-12-22 16:16:42,706 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:19:37,986 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:22:21,499 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:25:14,812 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:27:46,472 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:29:15,993 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:32:42,477 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:34:21,528 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:36:01,461 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:37:07,363 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:39:39,427 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:44:21,600 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:47:41,822 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-22 16:53:31,298 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 10:21:20,925 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 10:26:03,024 - INFO - Lead scoring initiated - Name: Ahsan Khan, Company: UCP, Job: Student, Source: website form, Message length: 173
+2025-12-23 10:26:03,024 - INFO - Rule-based scoring - Score: 5, Label: Warm, Confidence: 53.74%
+2025-12-23 10:26:06,618 - INFO - ML Model Ensemble: Prediction Warm, Confidence 43.20%
+2025-12-23 10:26:06,622 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 36.10%
+2025-12-23 10:26:06,625 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 70.94%
+2025-12-23 10:26:06,628 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 49.21%
+2025-12-23 10:27:09,704 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 10:27:11,302 - INFO - Lead scoring initiated - Name: Ahsan Khan, Company: UCP, Job: Student, Source: website form, Message length: 173
+2025-12-23 10:27:11,302 - INFO - Rule-based scoring - Score: -25, Label: Cold, Confidence: 32.08%
+2025-12-23 10:27:11,310 - INFO - ML Model Ensemble: Prediction Warm, Confidence 43.20%
+2025-12-23 10:27:11,311 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 36.10%
+2025-12-23 10:27:11,313 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 70.94%
+2025-12-23 10:27:11,315 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 49.21%
+2025-12-23 10:28:38,410 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 10:28:39,929 - INFO - Lead scoring initiated - Name: Ahsan Khan, Company: UCP, Job: Student, Source: website form, Message length: 173
+2025-12-23 10:28:39,930 - INFO - Rule-based scoring - Score: -25, Label: Cold, Confidence: 32.08%
+2025-12-23 10:28:39,937 - INFO - ML Model Ensemble: Prediction Warm, Confidence 43.20%
+2025-12-23 10:28:39,939 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 36.10%
+2025-12-23 10:28:39,941 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 70.94%
+2025-12-23 10:28:39,943 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 49.21%
+2025-12-23 10:30:03,185 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 10:30:04,580 - INFO - Lead scoring initiated - Name: Ahsan Khan, Company: UCP, Job: Student, Source: website form, Message length: 173
+2025-12-23 10:30:04,580 - INFO - Rule-based scoring - Score: -75, Label: Cold, Confidence: 9.53%
+2025-12-23 10:30:04,583 - INFO - ML Model Ensemble: Prediction Warm, Confidence 43.20%
+2025-12-23 10:30:04,585 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 36.10%
+2025-12-23 10:30:04,587 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 70.94%
+2025-12-23 10:30:04,588 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 49.21%
+2025-12-23 10:42:10,638 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 10:42:17,170 - INFO - Lead scoring initiated - Name: Ahsan Khan, Company: UCP, Job: Student, Source: website form, Message length: 173
+2025-12-23 10:42:17,170 - INFO - Rule-based scoring - Score: -100, Label: Cold, Confidence: 4.74%
+2025-12-23 10:42:17,177 - INFO - ML Model Ensemble: Prediction Warm, Confidence 43.20%
+2025-12-23 10:42:17,178 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 36.10%
+2025-12-23 10:42:17,180 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 70.94%
+2025-12-23 10:42:17,182 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 49.21%
+2025-12-23 10:46:51,698 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 10:47:02,717 - INFO - Lead scoring initiated - Name: Ahsan Khan, Company: UCP, Job: Student, Source: website form, Message length: 173
+2025-12-23 10:47:02,717 - INFO - Rule-based scoring - Score: -100, Label: Cold, Confidence: 4.74%
+2025-12-23 10:47:02,721 - INFO - ML Model Ensemble: Prediction Warm, Confidence 43.20%
+2025-12-23 10:47:02,724 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 36.10%
+2025-12-23 10:47:02,725 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 70.94%
+2025-12-23 10:47:02,726 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 49.21%
+2025-12-23 10:48:40,141 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 10:48:49,063 - INFO - Lead scoring initiated - Name: Ahsan Khan, Company: UCP, Job: Student, Source: website form, Message length: 173
+2025-12-23 10:48:49,064 - INFO - Rule-based scoring - Score: -100, Label: Cold, Confidence: 4.74%
+2025-12-23 10:48:49,069 - INFO - ML Model Ensemble: Prediction Warm, Confidence 43.20%
+2025-12-23 10:48:49,071 - INFO - ML Model Logistic Regression: Prediction Warm, Confidence 36.10%
+2025-12-23 10:48:49,074 - INFO - ML Model Naive Bayes: Prediction Warm, Confidence 70.94%
+2025-12-23 10:48:49,076 - INFO - ML Model Support Vector Machine: Prediction Warm, Confidence 49.21%
+2025-12-23 10:50:38,583 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 10:56:45,004 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 10:58:23,510 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 11:06:33,452 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 11:42:42,741 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-23 14:28:10,158 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-24 12:36:06,240 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-24 12:45:23,098 - INFO - Lead scoring initiated - Name: Mohammad Asad Ullah, Company: , Job: Student, Source: LinkedIn, Message length: 160
+2025-12-24 12:45:23,098 - INFO - Rule-based scoring - Score: -40, Label: Cold, Confidence: 23.15%
+2025-12-24 12:45:27,405 - ERROR - Failed to load/predict with model Ensemble: unsupported format string passed to NoneType.__format__
+2025-12-24 12:45:27,408 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 61.96%
+2025-12-24 12:45:27,410 - INFO - ML Model Naive Bayes: Prediction Cold, Confidence 99.16%
+2025-12-24 12:45:27,430 - INFO - ML Model Support Vector Machine: Prediction Cold, Confidence 87.55%
+2025-12-24 12:51:25,146 - INFO - Lead scoring initiated - Name: Mohammad Asad Ullah, Company: , Job: Student, Source: LinkedIn, Message length: 160
+2025-12-24 12:51:25,147 - INFO - Rule-based scoring - Score: -40, Label: Cold, Confidence: 23.15%
+2025-12-24 12:51:25,151 - ERROR - Failed to load/predict with model Ensemble: unsupported format string passed to NoneType.__format__
+2025-12-24 12:51:25,153 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 62.23%
+2025-12-24 12:51:25,155 - INFO - ML Model Naive Bayes: Prediction Cold, Confidence 99.20%
+2025-12-24 12:51:25,156 - INFO - ML Model Support Vector Machine: Prediction Cold, Confidence 87.35%
+2025-12-24 12:51:28,115 - INFO - Lead scoring initiated - Name: Mohammad Asad Ullah, Company: , Job: Student, Source: LinkedIn, Message length: 160
+2025-12-24 12:51:28,116 - INFO - Rule-based scoring - Score: -40, Label: Cold, Confidence: 23.15%
+2025-12-24 12:51:28,121 - ERROR - Failed to load/predict with model Ensemble: unsupported format string passed to NoneType.__format__
+2025-12-24 12:51:28,122 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 62.23%
+2025-12-24 12:51:28,124 - INFO - ML Model Naive Bayes: Prediction Cold, Confidence 99.20%
+2025-12-24 12:51:28,125 - INFO - ML Model Support Vector Machine: Prediction Cold, Confidence 87.35%
+2025-12-24 12:51:57,922 - INFO - Lead scoring initiated - Name: Mohammed Asad Ullah, Company: , Job: Student, Source: None, Message length: 160
+2025-12-24 12:51:57,922 - INFO - Rule-based scoring - Score: -40, Label: Cold, Confidence: 23.15%
+2025-12-24 12:51:57,935 - ERROR - Failed to load/predict with model Ensemble: unsupported format string passed to NoneType.__format__
+2025-12-24 12:51:57,938 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 62.23%
+2025-12-24 12:51:57,945 - INFO - ML Model Naive Bayes: Prediction Cold, Confidence 99.20%
+2025-12-24 12:51:57,947 - INFO - ML Model Support Vector Machine: Prediction Cold, Confidence 87.35%
+2025-12-24 12:56:52,595 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-24 12:56:55,800 - INFO - Lead scoring initiated - Name: Mohammed Asad Ullah, Company: , Job: Student, Source: None, Message length: 160
+2025-12-24 12:56:55,801 - INFO - Rule-based scoring - Score: -40, Label: Cold, Confidence: 23.15%
+2025-12-24 12:56:55,805 - INFO - ML Model Ensemble: Prediction Cold, Confidence N/A
+2025-12-24 12:56:55,806 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 62.23%
+2025-12-24 12:56:55,807 - INFO - ML Model Naive Bayes: Prediction Cold, Confidence 99.20%
+2025-12-24 12:56:55,808 - INFO - ML Model Support Vector Machine: Prediction Cold, Confidence 87.35%
+2025-12-24 12:57:09,915 - INFO - Lead saved to training data - Label: Cold
+2025-12-24 12:58:50,088 - INFO - Lead scoring initiated - Name: Mohammed Asad Ullah, Company: , Job: Student, Source: LinkedIn, Message length: 160
+2025-12-24 12:58:50,088 - INFO - Rule-based scoring - Score: -40, Label: Cold, Confidence: 23.15%
+2025-12-24 12:58:50,095 - INFO - ML Model Ensemble: Prediction Cold, Confidence N/A
+2025-12-24 12:58:50,097 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 62.23%
+2025-12-24 12:58:50,099 - INFO - ML Model Naive Bayes: Prediction Cold, Confidence 99.20%
+2025-12-24 12:58:50,101 - INFO - ML Model Support Vector Machine: Prediction Cold, Confidence 87.35%
+2025-12-24 12:59:17,033 - INFO - Lead saved to training data - Label: Cold
+2025-12-24 13:00:39,819 - INFO - Lead scoring initiated - Name: Mohammed Ansar, Company: , Job: Student, Source: LinkedIn, Message length: 160
+2025-12-24 13:00:39,819 - INFO - Rule-based scoring - Score: -40, Label: Cold, Confidence: 23.15%
+2025-12-24 13:00:39,824 - INFO - ML Model Ensemble: Prediction Cold, Confidence N/A
+2025-12-24 13:00:39,826 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 62.23%
+2025-12-24 13:00:39,827 - INFO - ML Model Naive Bayes: Prediction Cold, Confidence 99.20%
+2025-12-24 13:00:39,832 - INFO - ML Model Support Vector Machine: Prediction Cold, Confidence 87.35%
+2025-12-24 13:00:52,185 - INFO - Lead saved to training data - Label: Cold
+2025-12-24 13:03:08,199 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-24 13:03:12,509 - INFO - Lead saved to training data - Label: Cold
+2025-12-24 13:03:54,591 - INFO - Lead scoring initiated - Name: Mohammed Ansar, Company: , Job: Student, Source: LinkedIn, Message length: 160
+2025-12-24 13:03:54,592 - INFO - Rule-based scoring - Score: -40, Label: Cold, Confidence: 23.15%
+2025-12-24 13:03:54,598 - INFO - ML Model Ensemble: Prediction Cold, Confidence N/A
+2025-12-24 13:03:54,599 - INFO - ML Model Logistic Regression: Prediction Cold, Confidence 62.23%
+2025-12-24 13:03:54,601 - INFO - ML Model Naive Bayes: Prediction Cold, Confidence 99.20%
+2025-12-24 13:03:54,602 - INFO - ML Model Support Vector Machine: Prediction Cold, Confidence 87.35%
+2025-12-24 13:04:04,625 - ERROR - Failed to save lead to CSV
+2025-12-24 13:04:16,708 - INFO - Lead saved to training data - Label: Cold
+2025-12-24 13:06:15,190 - INFO - Lead scoring initiated - Name: Mohammed, Company: DeV, Job: CTO, Source: LinkedIn, Message length: 187
+2025-12-24 13:06:15,191 - INFO - Rule-based scoring - Score: 65, Label: Hot, Confidence: 87.54%
+2025-12-24 13:06:15,199 - INFO - ML Model Ensemble: Prediction Hot, Confidence N/A
+2025-12-24 13:06:15,200 - INFO - ML Model Logistic Regression: Prediction Hot, Confidence 42.98%
+2025-12-24 13:06:15,202 - INFO - ML Model Naive Bayes: Prediction Hot, Confidence 91.60%
+2025-12-24 13:06:15,205 - INFO - ML Model Support Vector Machine: Prediction Hot, Confidence 66.76%
+2025-12-24 13:06:30,430 - INFO - Lead saved to training data - Label: Hot
+2025-12-24 13:38:02,885 - INFO - file_cache is only supported with oauth2client<4.0.0
